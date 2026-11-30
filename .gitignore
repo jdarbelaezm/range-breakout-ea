@@ -1,0 +1,16 @@
+# Compiled EA
+*.ex5
+
+# Personal / optimized presets — keep them private
+*.set
+
+# Exported backtest data and reports
+*.csv
+*.htm
+*.html
+*.xml
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
